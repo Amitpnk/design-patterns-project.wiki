@@ -73,13 +73,6 @@ Strategy design pattern which helps to select algorithms on runtime
 Created IValidation
 
 ```c#
-    public interface ICustomer
-    {
-        // ...
-
-        //void Validate();
-    }
-
     public interface IValidation<T>
     {
         void Validate(T customer);
