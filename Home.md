@@ -7,3 +7,5 @@ Welcome to the design-patterns-project wiki!
     * Lazy loading with lazy keyword
 * [Lab2](Lab2) 
     * Simple Factory Pattern using DI Framework
+    * Physical Decoupling of Domain via Interface
+    * Strategy Design Pattern
